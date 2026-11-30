@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mightyjoemui.github.io/mightyjoemui/sitemap.xml
