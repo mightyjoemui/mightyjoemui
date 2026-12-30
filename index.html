@@ -641,6 +641,29 @@
       .press-card .meta { font-size: 0.85rem; color: var(--ink-soft); }
       .press-card a.read { font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; min-height: 36px; }
       .press-card a.read:hover { text-decoration: underline; }
+
+      /* ---------- Audiobook chapter list ---------- */
+      .chapter-head {
+        font-family: "Oswald", sans-serif; font-weight: 600; text-transform: uppercase;
+        letter-spacing: 0.04em; font-size: 1.3rem; margin: 38px 0 16px;
+      }
+      .chapter-list {
+        list-style: none; margin: 0; padding: 0; display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 12px;
+      }
+      .chapter-list a {
+        display: flex; align-items: center; gap: 12px; min-height: 52px;
+        padding: 13px 18px; background: var(--card); border: 1px solid var(--line);
+        border-radius: 10px; color: var(--ink); text-decoration: none; font-weight: 600;
+      }
+      .chapter-list a::before {
+        content: "▶"; flex: none; width: 30px; height: 30px; border-radius: 50%;
+        display: grid; place-items: center; font-size: 0.68rem; color: var(--red);
+        background: color-mix(in srgb, var(--red) 10%, transparent);
+      }
+      .chapter-list a::after { content: "↗"; margin-left: auto; color: var(--red); font-weight: 700; }
+      .chapter-list a:hover { border-color: var(--red); color: var(--red); }
+      .chapter-list a:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
       .syndication {
         margin-top: 22px; padding: 18px 22px; border: 1px dashed var(--gold);
         border-radius: 10px; background: color-mix(in srgb, var(--gold) 7%, transparent);
@@ -1252,7 +1275,7 @@ Mighty Joe Mui — go Big Red.</p>
           <div class="sec-head">
             <p class="sec-kicker">Listen to the Book</p>
             <h2>Audiobook</h2>
-            <p>Hear <em>Mighty Joe Mui</em> come to life. The audiobook edition is being released on YouTube, starting with the Foreword by W. Buckley Briggs — listen free on Jeremy Durgana’s YouTube channel.</p>
+            <p>Hear <em>Mighty Joe Mui</em> come to life. The complete audiobook — Foreword, Introduction and Chapters 1–19 — is on YouTube. Listen free on Jeremy Durgana’s YouTube channel.</p>
           </div>
           <div class="press-grid">
             <article class="press-card">
@@ -1263,7 +1286,31 @@ Mighty Joe Mui — go Big Red.</p>
               <a class="read" href="https://youtu.be/fg3pxE17jPM?si=QKlt9hLGpU8EvimpE" target="_blank" rel="noopener">Listen on YouTube →</a>
             </article>
           </div>
-          <p style="margin-top:22px;color:var(--ink-soft);max-width:46em;">More chapters will be added to the Audiobook section as they are released. Visit the <a href="https://www.youtube.com/@MightyJoeMui" target="_blank" rel="noopener">Mighty Joe Mui YouTube channel</a> to follow along.</p>
+          <h3 class="chapter-head">Listen chapter by chapter</h3>
+          <ol class="chapter-list">
+            <li><a href="https://youtu.be/fg3pxE17jPM" target="_blank" rel="noopener">Foreword</a></li>
+            <li><a href="https://youtu.be/pDI1sTRkLQ4" target="_blank" rel="noopener">Introduction</a></li>
+            <li><a href="https://youtu.be/rdm2fvdT2J4" target="_blank" rel="noopener">Chapter 1: Asia</a></li>
+            <li><a href="https://youtu.be/acfqIRxwHV0" target="_blank" rel="noopener">Chapter 2: Canada</a></li>
+            <li><a href="https://youtu.be/c5rXwtIksrw" target="_blank" rel="noopener">Chapter 3: Cornell, Here I Come!</a></li>
+            <li><a href="https://youtu.be/Hg14fOiSxTY" target="_blank" rel="noopener">Chapter 4: Cornell Sophomore</a></li>
+            <li><a href="https://youtu.be/QOe8hp43gys" target="_blank" rel="noopener">Chapter 5: Little Big Man on Campus</a></li>
+            <li><a href="https://youtu.be/9mY1YIMY3To" target="_blank" rel="noopener">Chapter 6: Saying Goodbye to Cornell</a></li>
+            <li><a href="https://youtu.be/xaH6OcI1Q1c" target="_blank" rel="noopener">Chapter 7: Chinatown</a></li>
+            <li><a href="https://youtu.be/mxq7vAp2gzo" target="_blank" rel="noopener">Chapter 8: Colgate &amp; The Pros</a></li>
+            <li><a href="https://youtu.be/Oop1acKzPjs" target="_blank" rel="noopener">Chapter 9: South China</a></li>
+            <li><a href="https://youtu.be/S2AyNlTz7uU" target="_blank" rel="noopener">Chapter 10: Atlanta</a></li>
+            <li><a href="https://youtu.be/4Kkw8qr-elU" target="_blank" rel="noopener">Chapter 11: The Boardroom</a></li>
+            <li><a href="https://youtu.be/WObEvXcmG8s" target="_blank" rel="noopener">Chapter 12: Closer To Home</a></li>
+            <li><a href="https://youtu.be/8Q1SYFdZYsY" target="_blank" rel="noopener">Chapter 13: Asian Pearl Restaurant</a></li>
+            <li><a href="https://youtu.be/FaQbcksO45k" target="_blank" rel="noopener">Chapter 14: World Cup</a></li>
+            <li><a href="https://youtu.be/VCB3Pq470LY" target="_blank" rel="noopener">Chapter 15: Land Banking</a></li>
+            <li><a href="https://youtu.be/5X7Cz-AQCFc" target="_blank" rel="noopener">Chapter 16: Toronto Chinese Soccer League</a></li>
+            <li><a href="https://youtu.be/uxNtKI69dgc" target="_blank" rel="noopener">Chapter 17: Hall of Fame</a></li>
+            <li><a href="https://youtu.be/KYzHj-rFGf8" target="_blank" rel="noopener">Chapter 18: Adapting to Asia &amp; Hawaii</a></li>
+            <li><a href="https://youtu.be/D16QCB18Rqg" target="_blank" rel="noopener">Chapter 19: Legends of Soccer Interview</a></li>
+          </ol>
+          <p style="margin-top:22px;color:var(--ink-soft);max-width:46em;">Visit the <a href="https://www.youtube.com/@MightyJoeMui" target="_blank" rel="noopener">Mighty Joe Mui YouTube channel</a> to follow along.</p>
         </div>
       </section>
 
